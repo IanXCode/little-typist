@@ -1,0 +1,4470 @@
+[
+[
+{
+"art": "ant",
+"what": "ant"
+},
+{
+"art": "bear",
+"what": "bear"
+},
+{
+"art": "bat",
+"what": "bat (the flying animal)"
+},
+{
+"art": "butterfly",
+"what": "butterfly"
+},
+{
+"art": "camel",
+"what": "camel"
+},
+{
+"art": "crab",
+"what": "crab"
+},
+{
+"art": "crocodile",
+"what": "crocodile"
+},
+{
+"art": "deer",
+"what": "deer"
+},
+{
+"art": "dolphin",
+"what": "dolphin"
+},
+{
+"art": "donkey",
+"what": "donkey"
+},
+{
+"art": "duck",
+"what": "duck"
+},
+{
+"art": "elephant",
+"what": "elephant"
+},
+{
+"art": "frog",
+"what": "frog"
+},
+{
+"art": "giraffe",
+"what": "giraffe"
+},
+{
+"art": "goat",
+"what": "goat"
+},
+{
+"art": "goose",
+"what": "goose"
+},
+{
+"art": "gorilla",
+"what": "gorilla"
+},
+{
+"art": "hamster",
+"what": "hamster"
+},
+{
+"art": "hippo",
+"what": "hippo"
+},
+{
+"art": "kangaroo",
+"what": "kangaroo"
+},
+{
+"art": "kitten",
+"what": "kitten"
+},
+{
+"art": "puppy",
+"what": "puppy"
+},
+{
+"art": "lion",
+"what": "lion"
+},
+{
+"art": "lizard",
+"what": "lizard"
+},
+{
+"art": "mouse",
+"what": "mouse"
+}
+],
+[
+{
+"art": "octopus",
+"what": "octopus"
+},
+{
+"art": "owl",
+"what": "owl"
+},
+{
+"art": "parrot",
+"what": "parrot"
+},
+{
+"art": "peacock",
+"what": "peacock"
+},
+{
+"art": "penguin",
+"what": "penguin"
+},
+{
+"art": "pig",
+"what": "pig"
+},
+{
+"art": "pigeon",
+"what": "pigeon"
+},
+{
+"art": "rabbit",
+"what": "rabbit"
+},
+{
+"art": "rhino",
+"what": "rhino"
+},
+{
+"art": "rooster",
+"what": "rooster"
+},
+{
+"art": "seal",
+"what": "seal (the sea animal)"
+},
+{
+"art": "shark",
+"what": "shark"
+},
+{
+"art": "sheep",
+"what": "sheep"
+},
+{
+"art": "snail",
+"what": "snail"
+},
+{
+"art": "snake",
+"what": "snake"
+},
+{
+"art": "spider",
+"what": "spider"
+},
+{
+"art": "squirrel",
+"what": "squirrel"
+},
+{
+"art": "tiger",
+"what": "tiger"
+},
+{
+"art": "turtle",
+"what": "turtle"
+},
+{
+"art": "whale",
+"what": "whale"
+},
+{
+"art": "wolf",
+"what": "wolf"
+},
+{
+"art": "worm",
+"what": "worm"
+},
+{
+"art": "dragonfly",
+"what": "dragonfly"
+},
+{
+"art": "ladybug",
+"what": "ladybug"
+},
+{
+"art": "caterpillar",
+"what": "caterpillar"
+}
+],
+[
+{
+"art": "grasshopper",
+"what": "grasshopper"
+},
+{
+"art": "mosquito",
+"what": "mosquito"
+},
+{
+"art": "fly",
+"what": "fly (the insect)"
+},
+{
+"art": "jellyfish",
+"what": "jellyfish"
+},
+{
+"art": "starfish",
+"what": "starfish"
+},
+{
+"art": "shrimp",
+"what": "shrimp"
+},
+{
+"art": "squid",
+"what": "squid"
+},
+{
+"art": "lobster",
+"what": "lobster"
+},
+{
+"art": "seahorse",
+"what": "seahorse"
+},
+{
+"art": "fox",
+"what": "fox"
+},
+{
+"art": "hedgehog",
+"what": "hedgehog"
+},
+{
+"art": "buffalo",
+"what": "buffalo (water buffalo)"
+},
+{
+"art": "komodo",
+"what": "komodo (komodo dragon)"
+},
+{
+"art": "gecko",
+"what": "gecko"
+},
+{
+"art": "eel",
+"what": "eel"
+},
+{
+"art": "stork",
+"what": "stork"
+},
+{
+"art": "crow",
+"what": "crow"
+},
+{
+"art": "sparrow",
+"what": "sparrow"
+},
+{
+"art": "chick",
+"what": "chick"
+},
+{
+"art": "duckling",
+"what": "duckling"
+},
+{
+"art": "lamb",
+"what": "lamb"
+},
+{
+"art": "calf",
+"what": "calf"
+},
+{
+"art": "pony",
+"what": "pony"
+},
+{
+"art": "bull",
+"what": "bull"
+},
+{
+"art": "leopard",
+"what": "leopard"
+}
+],
+[
+{
+"art": "cheetah",
+"what": "cheetah"
+},
+{
+"art": "llama",
+"what": "llama"
+},
+{
+"art": "otter",
+"what": "otter"
+},
+{
+"art": "raccoon",
+"what": "raccoon"
+},
+{
+"art": "sloth",
+"what": "sloth"
+},
+{
+"art": "chameleon",
+"what": "chameleon"
+},
+{
+"art": "toad",
+"what": "toad"
+},
+{
+"art": "tadpole",
+"what": "tadpole"
+},
+{
+"art": "moth",
+"what": "moth"
+},
+{
+"art": "wasp",
+"what": "wasp"
+},
+{
+"art": "scorpion",
+"what": "scorpion"
+},
+{
+"art": "centipede",
+"what": "centipede"
+},
+{
+"art": "clam",
+"what": "clam"
+},
+{
+"art": "goldfish",
+"what": "goldfish"
+},
+{
+"art": "catfish",
+"what": "catfish"
+},
+{
+"art": "stingray",
+"what": "stingray"
+},
+{
+"art": "toucan",
+"what": "toucan"
+},
+{
+"art": "hornbill",
+"what": "hornbill"
+},
+{
+"art": "cockatoo",
+"what": "cockatoo"
+},
+{
+"art": "hummingbird",
+"what": "hummingbird"
+},
+{
+"art": "woodpecker",
+"what": "woodpecker"
+},
+{
+"art": "ostrich",
+"what": "ostrich"
+},
+{
+"art": "turkey",
+"what": "turkey (the bird)"
+},
+{
+"art": "polar-bear",
+"what": "polar bear"
+},
+{
+"art": "tarsier",
+"what": "tarsier"
+}
+],
+[
+{
+"art": "tapir",
+"what": "tapir"
+},
+{
+"art": "pangolin",
+"what": "pangolin"
+},
+{
+"art": "reindeer",
+"what": "reindeer"
+},
+{
+"art": "walrus",
+"what": "walrus"
+},
+{
+"art": "mouse-deer",
+"what": "mouse deer"
+},
+{
+"art": "firefly",
+"what": "firefly"
+},
+{
+"art": "cricket",
+"what": "cricket (the insect)"
+},
+{
+"art": "cockroach",
+"what": "cockroach"
+},
+{
+"art": "banana",
+"what": "banana"
+},
+{
+"art": "orange",
+"what": "orange (the fruit)"
+},
+{
+"art": "grape",
+"what": "grape"
+},
+{
+"art": "watermelon",
+"what": "watermelon"
+},
+{
+"art": "pineapple",
+"what": "pineapple"
+},
+{
+"art": "papaya",
+"what": "papaya"
+},
+{
+"art": "coconut",
+"what": "coconut"
+},
+{
+"art": "strawberry",
+"what": "strawberry"
+},
+{
+"art": "cherry",
+"what": "cherry"
+},
+{
+"art": "pear",
+"what": "pear"
+},
+{
+"art": "peach",
+"what": "peach"
+},
+{
+"art": "melon",
+"what": "melon"
+},
+{
+"art": "durian",
+"what": "durian"
+},
+{
+"art": "rambutan",
+"what": "rambutan"
+},
+{
+"art": "mangosteen",
+"what": "mangosteen"
+},
+{
+"art": "guava",
+"what": "guava"
+},
+{
+"art": "starfruit",
+"what": "starfruit"
+}
+],
+[
+{
+"art": "jackfruit",
+"what": "jackfruit"
+},
+{
+"art": "avocado",
+"what": "avocado"
+},
+{
+"art": "lime",
+"what": "lime"
+},
+{
+"art": "kiwi",
+"what": "kiwi (the fruit)"
+},
+{
+"art": "blueberry",
+"what": "blueberry"
+},
+{
+"art": "dragon-fruit",
+"what": "dragon fruit"
+},
+{
+"art": "carrot",
+"what": "carrot"
+},
+{
+"art": "potato",
+"what": "potato"
+},
+{
+"art": "corn",
+"what": "corn"
+},
+{
+"art": "onion",
+"what": "onion"
+},
+{
+"art": "garlic",
+"what": "garlic"
+},
+{
+"art": "chili",
+"what": "chili"
+},
+{
+"art": "cucumber",
+"what": "cucumber"
+},
+{
+"art": "eggplant",
+"what": "eggplant"
+},
+{
+"art": "spinach",
+"what": "spinach"
+},
+{
+"art": "cabbage",
+"what": "cabbage"
+},
+{
+"art": "broccoli",
+"what": "broccoli"
+},
+{
+"art": "pumpkin",
+"what": "pumpkin"
+},
+{
+"art": "mushroom",
+"what": "mushroom"
+},
+{
+"art": "peanut",
+"what": "peanut"
+},
+{
+"art": "bean",
+"what": "bean (green beans)"
+},
+{
+"art": "pea",
+"what": "pea"
+},
+{
+"art": "ginger",
+"what": "ginger"
+},
+{
+"art": "lettuce",
+"what": "lettuce"
+},
+{
+"art": "celery",
+"what": "celery"
+}
+],
+[
+{
+"art": "radish",
+"what": "radish"
+},
+{
+"art": "sweet-potato",
+"what": "sweet potato"
+},
+{
+"art": "cassava",
+"what": "cassava"
+},
+{
+"art": "bread",
+"what": "bread"
+},
+{
+"art": "cake",
+"what": "cake"
+},
+{
+"art": "cookie",
+"what": "cookie"
+},
+{
+"art": "candy",
+"what": "candy"
+},
+{
+"art": "ice-cream",
+"what": "ice cream"
+},
+{
+"art": "cheese",
+"what": "cheese"
+},
+{
+"art": "butter",
+"what": "butter"
+},
+{
+"art": "honey",
+"what": "honey"
+},
+{
+"art": "jam",
+"what": "jam (jar of fruit jam)"
+},
+{
+"art": "sugar",
+"what": "sugar"
+},
+{
+"art": "salt",
+"what": "salt"
+},
+{
+"art": "pepper",
+"what": "pepper (pepper shaker)"
+},
+{
+"art": "noodles",
+"what": "noodles"
+},
+{
+"art": "soup",
+"what": "soup"
+},
+{
+"art": "pizza",
+"what": "pizza"
+},
+{
+"art": "burger",
+"what": "burger"
+},
+{
+"art": "sandwich",
+"what": "sandwich"
+},
+{
+"art": "sausage",
+"what": "sausage"
+},
+{
+"art": "meatball",
+"what": "meatball (bowl of bakso meatball soup)"
+},
+{
+"art": "satay",
+"what": "satay"
+},
+{
+"art": "fried-rice",
+"what": "fried rice"
+},
+{
+"art": "tofu",
+"what": "tofu"
+}
+],
+[
+{
+"art": "tempeh",
+"what": "tempeh"
+},
+{
+"art": "cracker",
+"what": "cracker (Indonesian kerupuk crackers)"
+},
+{
+"art": "porridge",
+"what": "porridge"
+},
+{
+"art": "pancake",
+"what": "pancake"
+},
+{
+"art": "donut",
+"what": "donut"
+},
+{
+"art": "popcorn",
+"what": "popcorn"
+},
+{
+"art": "juice",
+"what": "juice"
+},
+{
+"art": "coffee",
+"what": "coffee"
+},
+{
+"art": "soda",
+"what": "soda"
+},
+{
+"art": "yogurt",
+"what": "yogurt"
+},
+{
+"art": "cereal",
+"what": "cereal"
+},
+{
+"art": "pasta",
+"what": "pasta"
+},
+{
+"art": "steak",
+"what": "steak"
+},
+{
+"art": "fried-chicken",
+"what": "fried chicken"
+},
+{
+"art": "french-fries",
+"what": "french fries"
+},
+{
+"art": "omelet",
+"what": "omelet"
+},
+{
+"art": "sushi",
+"what": "sushi"
+},
+{
+"art": "pie",
+"what": "pie"
+},
+{
+"art": "pudding",
+"what": "pudding"
+},
+{
+"art": "jelly",
+"what": "jelly"
+},
+{
+"art": "lollipop",
+"what": "lollipop"
+},
+{
+"art": "biscuit",
+"what": "biscuit"
+},
+{
+"art": "cupcake",
+"what": "cupcake"
+},
+{
+"art": "sauce",
+"what": "sauce"
+},
+{
+"art": "ketchup",
+"what": "ketchup"
+}
+],
+[
+{
+"art": "soy-sauce",
+"what": "soy sauce"
+},
+{
+"art": "coconut-milk",
+"what": "coconut milk"
+},
+{
+"art": "ice",
+"what": "ice (ice cubes)"
+},
+{
+"art": "meat",
+"what": "meat"
+},
+{
+"art": "fried-egg",
+"what": "fried egg"
+},
+{
+"art": "boiled-egg",
+"what": "boiled egg"
+},
+{
+"art": "fried-banana",
+"what": "fried banana"
+},
+{
+"art": "rendang",
+"what": "rendang (Indonesian beef rendang on a plate)"
+},
+{
+"art": "martabak",
+"what": "martabak (Indonesian sweet martabak)"
+},
+{
+"art": "klepon",
+"what": "klepon (green Indonesian klepon rice balls with coconut)"
+},
+{
+"art": "lontong",
+"what": "lontong (Indonesian rice cake in banana leaf)"
+},
+{
+"art": "ketupat",
+"what": "ketupat (woven diamond rice cake)"
+},
+{
+"art": "sambal",
+"what": "sambal (small bowl of red chili sambal)"
+},
+{
+"art": "lunch-box",
+"what": "lunch box"
+},
+{
+"art": "snack",
+"what": "snack"
+},
+{
+"art": "breakfast",
+"what": "breakfast"
+},
+{
+"art": "lunch",
+"what": "lunch"
+},
+{
+"art": "dinner",
+"what": "dinner"
+},
+{
+"art": "vegetable",
+"what": "vegetable (a basket of vegetables)"
+},
+{
+"art": "fruit",
+"what": "fruit (a bowl of mixed fruit)"
+},
+{
+"art": "seed",
+"what": "seed"
+},
+{
+"art": "flour",
+"what": "flour"
+},
+{
+"art": "oil",
+"what": "oil (bottle of cooking oil)"
+},
+{
+"art": "lemonade",
+"what": "lemonade"
+},
+{
+"art": "milkshake",
+"what": "milkshake"
+}
+],
+[
+{
+"art": "toast",
+"what": "toast"
+},
+{
+"art": "dumpling",
+"what": "dumpling"
+},
+{
+"art": "spring-roll",
+"what": "spring roll"
+},
+{
+"art": "cotton-candy",
+"what": "cotton candy"
+},
+{
+"art": "gum",
+"what": "gum (bubble gum)"
+},
+{
+"art": "raisin",
+"what": "raisin"
+},
+{
+"art": "olive",
+"what": "olive"
+},
+{
+"art": "date",
+"what": "date (the sweet fruit)"
+},
+{
+"art": "cashew",
+"what": "cashew"
+},
+{
+"art": "cinnamon",
+"what": "cinnamon"
+},
+{
+"art": "head",
+"what": "head"
+},
+{
+"art": "hair",
+"what": "hair"
+},
+{
+"art": "face",
+"what": "face"
+},
+{
+"art": "ear",
+"what": "ear"
+},
+{
+"art": "nose",
+"what": "nose"
+},
+{
+"art": "mouth",
+"what": "mouth"
+},
+{
+"art": "tooth",
+"what": "tooth"
+},
+{
+"art": "tongue",
+"what": "tongue"
+},
+{
+"art": "lip",
+"what": "lip"
+},
+{
+"art": "neck",
+"what": "neck"
+},
+{
+"art": "shoulder",
+"what": "shoulder"
+},
+{
+"art": "arm",
+"what": "arm"
+},
+{
+"art": "elbow",
+"what": "elbow"
+},
+{
+"art": "finger",
+"what": "finger"
+},
+{
+"art": "fingernail",
+"what": "fingernail"
+}
+],
+[
+{
+"art": "tummy",
+"what": "tummy"
+},
+{
+"art": "back",
+"what": "back (a child's back)"
+},
+{
+"art": "leg",
+"what": "leg"
+},
+{
+"art": "knee",
+"what": "knee"
+},
+{
+"art": "toe",
+"what": "toe"
+},
+{
+"art": "brain",
+"what": "brain"
+},
+{
+"art": "bone",
+"what": "bone"
+},
+{
+"art": "skin",
+"what": "skin"
+},
+{
+"art": "eyebrow",
+"what": "eyebrow"
+},
+{
+"art": "eyelash",
+"what": "eyelash"
+},
+{
+"art": "cheek",
+"what": "cheek"
+},
+{
+"art": "chin",
+"what": "chin"
+},
+{
+"art": "beard",
+"what": "beard"
+},
+{
+"art": "moustache",
+"what": "moustache"
+},
+{
+"art": "muscle",
+"what": "muscle"
+},
+{
+"art": "tear",
+"what": "tear (a teardrop on a cheek)"
+},
+{
+"art": "smile",
+"what": "smile"
+},
+{
+"art": "palm",
+"what": "palm"
+},
+{
+"art": "forehead",
+"what": "forehead"
+},
+{
+"art": "heel",
+"what": "heel"
+},
+{
+"art": "waist",
+"what": "waist"
+},
+{
+"art": "body",
+"what": "body"
+},
+{
+"art": "baby",
+"what": "baby"
+},
+{
+"art": "boy",
+"what": "boy"
+},
+{
+"art": "girl",
+"what": "girl"
+}
+],
+[
+{
+"art": "child",
+"what": "child"
+},
+{
+"art": "older-sibling",
+"what": "older sibling (big sister holding little brother's hand, arrow to the big one)"
+},
+{
+"art": "younger-sibling",
+"what": "younger sibling (little brother with big sister, arrow to the little one)"
+},
+{
+"art": "grandma",
+"what": "grandma"
+},
+{
+"art": "grandpa",
+"what": "grandpa"
+},
+{
+"art": "aunt",
+"what": "aunt"
+},
+{
+"art": "uncle",
+"what": "uncle"
+},
+{
+"art": "family",
+"what": "family"
+},
+{
+"art": "twins",
+"what": "twins"
+},
+{
+"art": "cousin",
+"what": "cousin"
+},
+{
+"art": "teacher",
+"what": "teacher"
+},
+{
+"art": "doctor",
+"what": "doctor"
+},
+{
+"art": "nurse",
+"what": "nurse"
+},
+{
+"art": "farmer",
+"what": "farmer"
+},
+{
+"art": "fisherman",
+"what": "fisherman"
+},
+{
+"art": "police",
+"what": "police (friendly police officer)"
+},
+{
+"art": "firefighter",
+"what": "firefighter"
+},
+{
+"art": "pilot",
+"what": "pilot"
+},
+{
+"art": "driver",
+"what": "driver"
+},
+{
+"art": "chef",
+"what": "chef"
+},
+{
+"art": "baker",
+"what": "baker"
+},
+{
+"art": "dentist",
+"what": "dentist"
+},
+{
+"art": "soldier",
+"what": "soldier"
+},
+{
+"art": "sailor",
+"what": "sailor"
+},
+{
+"art": "astronaut",
+"what": "astronaut"
+}
+],
+[
+{
+"art": "singer",
+"what": "singer"
+},
+{
+"art": "dancer",
+"what": "dancer"
+},
+{
+"art": "painter",
+"what": "painter"
+},
+{
+"art": "writer",
+"what": "writer"
+},
+{
+"art": "king",
+"what": "king"
+},
+{
+"art": "prince",
+"what": "prince"
+},
+{
+"art": "princess",
+"what": "princess"
+},
+{
+"art": "knight",
+"what": "knight"
+},
+{
+"art": "pirate",
+"what": "pirate"
+},
+{
+"art": "clown",
+"what": "clown"
+},
+{
+"art": "wizard",
+"what": "wizard"
+},
+{
+"art": "fairy",
+"what": "fairy"
+},
+{
+"art": "mermaid",
+"what": "mermaid"
+},
+{
+"art": "giant",
+"what": "giant"
+},
+{
+"art": "robot",
+"what": "robot"
+},
+{
+"art": "alien",
+"what": "alien"
+},
+{
+"art": "ghost",
+"what": "ghost (cute friendly ghost)"
+},
+{
+"art": "monster",
+"what": "monster (cute friendly monster)"
+},
+{
+"art": "dragon",
+"what": "dragon"
+},
+{
+"art": "angel",
+"what": "angel"
+},
+{
+"art": "superhero",
+"what": "superhero"
+},
+{
+"art": "student",
+"what": "student"
+},
+{
+"art": "neighbor",
+"what": "neighbor"
+},
+{
+"art": "guest",
+"what": "guest"
+},
+{
+"art": "tailor",
+"what": "tailor"
+}
+],
+[
+{
+"art": "barber",
+"what": "barber"
+},
+{
+"art": "carpenter",
+"what": "carpenter"
+},
+{
+"art": "mechanic",
+"what": "mechanic"
+},
+{
+"art": "postman",
+"what": "postman"
+},
+{
+"art": "waiter",
+"what": "waiter"
+},
+{
+"art": "seller",
+"what": "seller (market seller at a stall)"
+},
+{
+"art": "judge",
+"what": "judge"
+},
+{
+"art": "president",
+"what": "president"
+},
+{
+"art": "scientist",
+"what": "scientist"
+},
+{
+"art": "athlete",
+"what": "athlete"
+},
+{
+"art": "swimmer",
+"what": "swimmer"
+},
+{
+"art": "cyclist",
+"what": "cyclist"
+},
+{
+"art": "magician",
+"what": "magician"
+},
+{
+"art": "detective",
+"what": "detective"
+},
+{
+"art": "vet",
+"what": "vet"
+},
+{
+"art": "librarian",
+"what": "librarian"
+},
+{
+"art": "photographer",
+"what": "photographer"
+},
+{
+"art": "musician",
+"what": "musician"
+},
+{
+"art": "gardener",
+"what": "gardener"
+},
+{
+"art": "builder",
+"what": "builder"
+},
+{
+"art": "team",
+"what": "team"
+},
+{
+"art": "man",
+"what": "man"
+},
+{
+"art": "woman",
+"what": "woman"
+},
+{
+"art": "person",
+"what": "person"
+},
+{
+"art": "hero",
+"what": "hero"
+}
+],
+[
+{
+"art": "thief",
+"what": "thief (cartoon burglar with mask and sack)"
+},
+{
+"art": "dwarf",
+"what": "dwarf (fairy-tale dwarf)"
+},
+{
+"art": "table",
+"what": "table"
+},
+{
+"art": "chair",
+"what": "chair"
+},
+{
+"art": "bed",
+"what": "bed"
+},
+{
+"art": "pillow",
+"what": "pillow"
+},
+{
+"art": "blanket",
+"what": "blanket"
+},
+{
+"art": "lamp",
+"what": "lamp"
+},
+{
+"art": "window",
+"what": "window"
+},
+{
+"art": "door",
+"what": "door"
+},
+{
+"art": "roof",
+"what": "roof"
+},
+{
+"art": "wall",
+"what": "wall (brick wall)"
+},
+{
+"art": "floor",
+"what": "floor (tiled floor)"
+},
+{
+"art": "stairs",
+"what": "stairs"
+},
+{
+"art": "key",
+"what": "key"
+},
+{
+"art": "clock",
+"what": "clock"
+},
+{
+"art": "mirror",
+"what": "mirror"
+},
+{
+"art": "sofa",
+"what": "sofa"
+},
+{
+"art": "cupboard",
+"what": "cupboard"
+},
+{
+"art": "shelf",
+"what": "shelf"
+},
+{
+"art": "fan",
+"what": "fan"
+},
+{
+"art": "fridge",
+"what": "fridge"
+},
+{
+"art": "stove",
+"what": "stove"
+},
+{
+"art": "oven",
+"what": "oven"
+},
+{
+"art": "sink",
+"what": "sink"
+}
+],
+[
+{
+"art": "tap",
+"what": "tap"
+},
+{
+"art": "bathtub",
+"what": "bathtub"
+},
+{
+"art": "shower",
+"what": "shower"
+},
+{
+"art": "toilet",
+"what": "toilet"
+},
+{
+"art": "soap",
+"what": "soap"
+},
+{
+"art": "towel",
+"what": "towel"
+},
+{
+"art": "toothbrush",
+"what": "toothbrush"
+},
+{
+"art": "toothpaste",
+"what": "toothpaste"
+},
+{
+"art": "comb",
+"what": "comb"
+},
+{
+"art": "shampoo",
+"what": "shampoo"
+},
+{
+"art": "bucket",
+"what": "bucket"
+},
+{
+"art": "broom",
+"what": "broom"
+},
+{
+"art": "mop",
+"what": "mop"
+},
+{
+"art": "trash-can",
+"what": "trash can"
+},
+{
+"art": "plate",
+"what": "plate"
+},
+{
+"art": "bowl",
+"what": "bowl"
+},
+{
+"art": "spoon",
+"what": "spoon"
+},
+{
+"art": "fork",
+"what": "fork"
+},
+{
+"art": "knife",
+"what": "knife (table knife)"
+},
+{
+"art": "cup",
+"what": "cup"
+},
+{
+"art": "bottle",
+"what": "bottle"
+},
+{
+"art": "pan",
+"what": "pan"
+},
+{
+"art": "pot",
+"what": "pot"
+},
+{
+"art": "kettle",
+"what": "kettle"
+},
+{
+"art": "teapot",
+"what": "teapot"
+}
+],
+[
+{
+"art": "tray",
+"what": "tray"
+},
+{
+"art": "basket",
+"what": "basket"
+},
+{
+"art": "candle",
+"what": "candle"
+},
+{
+"art": "matches",
+"what": "matches"
+},
+{
+"art": "umbrella",
+"what": "umbrella"
+},
+{
+"art": "phone",
+"what": "phone"
+},
+{
+"art": "television",
+"what": "television"
+},
+{
+"art": "radio",
+"what": "radio"
+},
+{
+"art": "computer",
+"what": "computer"
+},
+{
+"art": "laptop",
+"what": "laptop"
+},
+{
+"art": "keyboard",
+"what": "keyboard"
+},
+{
+"art": "camera",
+"what": "camera"
+},
+{
+"art": "battery",
+"what": "battery"
+},
+{
+"art": "flashlight",
+"what": "flashlight"
+},
+{
+"art": "bell",
+"what": "bell"
+},
+{
+"art": "rope",
+"what": "rope"
+},
+{
+"art": "ladder",
+"what": "ladder"
+},
+{
+"art": "hammer",
+"what": "hammer"
+},
+{
+"art": "nail",
+"what": "nail (a metal nail)"
+},
+{
+"art": "saw",
+"what": "saw"
+},
+{
+"art": "screwdriver",
+"what": "screwdriver"
+},
+{
+"art": "scissors",
+"what": "scissors"
+},
+{
+"art": "needle",
+"what": "needle"
+},
+{
+"art": "thread",
+"what": "thread"
+},
+{
+"art": "button",
+"what": "button"
+}
+],
+[
+{
+"art": "glue",
+"what": "glue"
+},
+{
+"art": "tape",
+"what": "tape"
+},
+{
+"art": "paper",
+"what": "paper"
+},
+{
+"art": "pencil",
+"what": "pencil"
+},
+{
+"art": "pen",
+"what": "pen"
+},
+{
+"art": "eraser",
+"what": "eraser"
+},
+{
+"art": "ruler",
+"what": "ruler"
+},
+{
+"art": "crayon",
+"what": "crayon"
+},
+{
+"art": "paint",
+"what": "paint (cans of paint)"
+},
+{
+"art": "brush",
+"what": "brush (paintbrush)"
+},
+{
+"art": "notebook",
+"what": "notebook"
+},
+{
+"art": "letter",
+"what": "letter (a letter in the mail)"
+},
+{
+"art": "envelope",
+"what": "envelope"
+},
+{
+"art": "stamp",
+"what": "stamp"
+},
+{
+"art": "map",
+"what": "map"
+},
+{
+"art": "globe",
+"what": "globe"
+},
+{
+"art": "calendar",
+"what": "calendar"
+},
+{
+"art": "newspaper",
+"what": "newspaper"
+},
+{
+"art": "magazine",
+"what": "magazine"
+},
+{
+"art": "picture",
+"what": "picture (a child's drawing)"
+},
+{
+"art": "photo",
+"what": "photo"
+},
+{
+"art": "frame",
+"what": "frame"
+},
+{
+"art": "gift",
+"what": "gift"
+},
+{
+"art": "balloon",
+"what": "balloon"
+},
+{
+"art": "kite",
+"what": "kite"
+}
+],
+[
+{
+"art": "doll",
+"what": "doll"
+},
+{
+"art": "puzzle",
+"what": "puzzle"
+},
+{
+"art": "blocks",
+"what": "blocks (toy building blocks)"
+},
+{
+"art": "marbles",
+"what": "marbles"
+},
+{
+"art": "drum",
+"what": "drum"
+},
+{
+"art": "piano",
+"what": "piano"
+},
+{
+"art": "violin",
+"what": "violin"
+},
+{
+"art": "flute",
+"what": "flute"
+},
+{
+"art": "trumpet",
+"what": "trumpet"
+},
+{
+"art": "angklung",
+"what": "angklung (Indonesian bamboo angklung instrument)"
+},
+{
+"art": "gong",
+"what": "gong"
+},
+{
+"art": "whistle",
+"what": "whistle"
+},
+{
+"art": "ticket",
+"what": "ticket"
+},
+{
+"art": "money",
+"what": "money"
+},
+{
+"art": "coin",
+"what": "coin"
+},
+{
+"art": "wallet",
+"what": "wallet"
+},
+{
+"art": "suitcase",
+"what": "suitcase"
+},
+{
+"art": "tent",
+"what": "tent"
+},
+{
+"art": "lantern",
+"what": "lantern"
+},
+{
+"art": "mat",
+"what": "mat (woven floor mat)"
+},
+{
+"art": "carpet",
+"what": "carpet"
+},
+{
+"art": "curtain",
+"what": "curtain"
+},
+{
+"art": "fence",
+"what": "fence"
+},
+{
+"art": "gate",
+"what": "gate"
+},
+{
+"art": "garden",
+"what": "garden"
+}
+],
+[
+{
+"art": "well",
+"what": "well (water well)"
+},
+{
+"art": "swing",
+"what": "swing"
+},
+{
+"art": "slide",
+"what": "slide (playground slide)"
+},
+{
+"art": "seesaw",
+"what": "seesaw"
+},
+{
+"art": "pool",
+"what": "pool"
+},
+{
+"art": "hose",
+"what": "hose"
+},
+{
+"art": "watering-can",
+"what": "watering can"
+},
+{
+"art": "shovel",
+"what": "shovel"
+},
+{
+"art": "rake",
+"what": "rake"
+},
+{
+"art": "wheelbarrow",
+"what": "wheelbarrow"
+},
+{
+"art": "flowerpot",
+"what": "flowerpot"
+},
+{
+"art": "mailbox",
+"what": "mailbox"
+},
+{
+"art": "doorbell",
+"what": "doorbell"
+},
+{
+"art": "padlock",
+"what": "padlock"
+},
+{
+"art": "chain",
+"what": "chain"
+},
+{
+"art": "magnet",
+"what": "magnet"
+},
+{
+"art": "telescope",
+"what": "telescope"
+},
+{
+"art": "microscope",
+"what": "microscope"
+},
+{
+"art": "compass",
+"what": "compass"
+},
+{
+"art": "binoculars",
+"what": "binoculars"
+},
+{
+"art": "thermometer",
+"what": "thermometer"
+},
+{
+"art": "medicine",
+"what": "medicine"
+},
+{
+"art": "bandage",
+"what": "bandage"
+},
+{
+"art": "glasses",
+"what": "glasses"
+},
+{
+"art": "watch",
+"what": "watch"
+}
+],
+[
+{
+"art": "ring",
+"what": "ring"
+},
+{
+"art": "necklace",
+"what": "necklace"
+},
+{
+"art": "crown",
+"what": "crown"
+},
+{
+"art": "mask",
+"what": "mask"
+},
+{
+"art": "wand",
+"what": "wand"
+},
+{
+"art": "treasure",
+"what": "treasure"
+},
+{
+"art": "medal",
+"what": "medal"
+},
+{
+"art": "whiteboard",
+"what": "whiteboard"
+},
+{
+"art": "chalk",
+"what": "chalk"
+},
+{
+"art": "desk",
+"what": "desk"
+},
+{
+"art": "sticker",
+"what": "sticker"
+},
+{
+"art": "toy-car",
+"what": "toy car"
+},
+{
+"art": "sponge",
+"what": "sponge"
+},
+{
+"art": "iron",
+"what": "iron (clothes iron)"
+},
+{
+"art": "washing-machine",
+"what": "washing machine"
+},
+{
+"art": "vacuum",
+"what": "vacuum"
+},
+{
+"art": "light-bulb",
+"what": "light bulb"
+},
+{
+"art": "plug",
+"what": "plug"
+},
+{
+"art": "remote",
+"what": "remote"
+},
+{
+"art": "speaker",
+"what": "speaker"
+},
+{
+"art": "headphones",
+"what": "headphones"
+},
+{
+"art": "microphone",
+"what": "microphone"
+},
+{
+"art": "tablet",
+"what": "tablet"
+},
+{
+"art": "printer",
+"what": "printer"
+},
+{
+"art": "screen",
+"what": "screen (computer monitor)"
+}
+],
+[
+{
+"art": "hanger",
+"what": "hanger"
+},
+{
+"art": "drawer",
+"what": "drawer"
+},
+{
+"art": "bench",
+"what": "bench"
+},
+{
+"art": "diaper",
+"what": "diaper"
+},
+{
+"art": "pacifier",
+"what": "pacifier"
+},
+{
+"art": "stroller",
+"what": "stroller"
+},
+{
+"art": "shirt",
+"what": "shirt"
+},
+{
+"art": "pants",
+"what": "pants"
+},
+{
+"art": "shorts",
+"what": "shorts"
+},
+{
+"art": "skirt",
+"what": "skirt"
+},
+{
+"art": "dress",
+"what": "dress"
+},
+{
+"art": "sock",
+"what": "sock"
+},
+{
+"art": "sandal",
+"what": "sandal"
+},
+{
+"art": "boot",
+"what": "boot"
+},
+{
+"art": "glove",
+"what": "glove"
+},
+{
+"art": "scarf",
+"what": "scarf"
+},
+{
+"art": "belt",
+"what": "belt"
+},
+{
+"art": "tie",
+"what": "tie (necktie)"
+},
+{
+"art": "cap",
+"what": "cap"
+},
+{
+"art": "helmet",
+"what": "helmet"
+},
+{
+"art": "raincoat",
+"what": "raincoat"
+},
+{
+"art": "sweater",
+"what": "sweater"
+},
+{
+"art": "pajamas",
+"what": "pajamas"
+},
+{
+"art": "uniform",
+"what": "uniform (Indonesian red and white school uniform)"
+},
+{
+"art": "batik",
+"what": "batik (batik shirt)"
+}
+],
+[
+{
+"art": "sarong",
+"what": "sarong"
+},
+{
+"art": "kebaya",
+"what": "kebaya"
+},
+{
+"art": "peci",
+"what": "peci (black Indonesian peci cap)"
+},
+{
+"art": "hijab",
+"what": "hijab (smiling girl wearing a hijab)"
+},
+{
+"art": "swimsuit",
+"what": "swimsuit"
+},
+{
+"art": "pocket",
+"what": "pocket"
+},
+{
+"art": "zipper",
+"what": "zipper"
+},
+{
+"art": "ribbon",
+"what": "ribbon"
+},
+{
+"art": "slipper",
+"what": "slipper"
+},
+{
+"art": "coat",
+"what": "coat"
+},
+{
+"art": "vest",
+"what": "vest"
+},
+{
+"art": "apron",
+"what": "apron"
+},
+{
+"art": "earring",
+"what": "earring"
+},
+{
+"art": "bracelet",
+"what": "bracelet"
+},
+{
+"art": "sky",
+"what": "sky"
+},
+{
+"art": "cloud",
+"what": "cloud"
+},
+{
+"art": "wind",
+"what": "wind"
+},
+{
+"art": "storm",
+"what": "storm"
+},
+{
+"art": "lightning",
+"what": "lightning"
+},
+{
+"art": "thunder",
+"what": "thunder (dark cloud with a loud boom)"
+},
+{
+"art": "snow",
+"what": "snow"
+},
+{
+"art": "fog",
+"what": "fog"
+},
+{
+"art": "sea",
+"what": "sea"
+},
+{
+"art": "beach",
+"what": "beach"
+},
+{
+"art": "wave",
+"what": "wave"
+}
+],
+[
+{
+"art": "sand",
+"what": "sand (sandcastle pile of sand)"
+},
+{
+"art": "island",
+"what": "island"
+},
+{
+"art": "river",
+"what": "river"
+},
+{
+"art": "lake",
+"what": "lake"
+},
+{
+"art": "waterfall",
+"what": "waterfall"
+},
+{
+"art": "mountain",
+"what": "mountain"
+},
+{
+"art": "volcano",
+"what": "volcano"
+},
+{
+"art": "hill",
+"what": "hill"
+},
+{
+"art": "forest",
+"what": "forest"
+},
+{
+"art": "field",
+"what": "field"
+},
+{
+"art": "rice-field",
+"what": "rice field"
+},
+{
+"art": "cave",
+"what": "cave"
+},
+{
+"art": "stone",
+"what": "stone"
+},
+{
+"art": "soil",
+"what": "soil"
+},
+{
+"art": "mud",
+"what": "mud"
+},
+{
+"art": "grass",
+"what": "grass"
+},
+{
+"art": "leaf",
+"what": "leaf"
+},
+{
+"art": "root",
+"what": "root"
+},
+{
+"art": "branch",
+"what": "branch"
+},
+{
+"art": "bamboo",
+"what": "bamboo"
+},
+{
+"art": "palm-tree",
+"what": "palm tree"
+},
+{
+"art": "rose",
+"what": "rose"
+},
+{
+"art": "jasmine",
+"what": "jasmine"
+},
+{
+"art": "orchid",
+"what": "orchid"
+},
+{
+"art": "sunflower",
+"what": "sunflower"
+}
+],
+[
+{
+"art": "lotus",
+"what": "lotus"
+},
+{
+"art": "cactus",
+"what": "cactus"
+},
+{
+"art": "seedling",
+"what": "seedling"
+},
+{
+"art": "fire",
+"what": "fire"
+},
+{
+"art": "smoke",
+"what": "smoke"
+},
+{
+"art": "earth",
+"what": "earth (planet Earth)"
+},
+{
+"art": "planet",
+"what": "planet (ringed planet)"
+},
+{
+"art": "comet",
+"what": "comet"
+},
+{
+"art": "space",
+"what": "space"
+},
+{
+"art": "world",
+"what": "world (world map)"
+},
+{
+"art": "desert",
+"what": "desert"
+},
+{
+"art": "valley",
+"what": "valley"
+},
+{
+"art": "cliff",
+"what": "cliff"
+},
+{
+"art": "pond",
+"what": "pond"
+},
+{
+"art": "bridge",
+"what": "bridge"
+},
+{
+"art": "road",
+"what": "road"
+},
+{
+"art": "village",
+"what": "village"
+},
+{
+"art": "city",
+"what": "city"
+},
+{
+"art": "market",
+"what": "market"
+},
+{
+"art": "shop",
+"what": "shop"
+},
+{
+"art": "mall",
+"what": "mall"
+},
+{
+"art": "hospital",
+"what": "hospital"
+},
+{
+"art": "mosque",
+"what": "mosque"
+},
+{
+"art": "church",
+"what": "church"
+},
+{
+"art": "temple",
+"what": "temple (Borobudur-style stone temple)"
+}
+],
+[
+{
+"art": "library",
+"what": "library"
+},
+{
+"art": "museum",
+"what": "museum"
+},
+{
+"art": "zoo",
+"what": "zoo"
+},
+{
+"art": "playground",
+"what": "playground"
+},
+{
+"art": "farm",
+"what": "farm"
+},
+{
+"art": "factory",
+"what": "factory"
+},
+{
+"art": "office",
+"what": "office"
+},
+{
+"art": "bank",
+"what": "bank"
+},
+{
+"art": "hotel",
+"what": "hotel"
+},
+{
+"art": "restaurant",
+"what": "restaurant"
+},
+{
+"art": "kitchen",
+"what": "kitchen"
+},
+{
+"art": "bedroom",
+"what": "bedroom"
+},
+{
+"art": "bathroom",
+"what": "bathroom"
+},
+{
+"art": "classroom",
+"what": "classroom"
+},
+{
+"art": "yard",
+"what": "yard"
+},
+{
+"art": "garage",
+"what": "garage"
+},
+{
+"art": "station",
+"what": "station (train station)"
+},
+{
+"art": "airport",
+"what": "airport"
+},
+{
+"art": "harbor",
+"what": "harbor"
+},
+{
+"art": "bus-stop",
+"what": "bus stop"
+},
+{
+"art": "gas-station",
+"what": "gas station"
+},
+{
+"art": "post-office",
+"what": "post office"
+},
+{
+"art": "police-station",
+"what": "police station"
+},
+{
+"art": "stadium",
+"what": "stadium"
+},
+{
+"art": "cinema",
+"what": "cinema"
+}
+],
+[
+{
+"art": "castle",
+"what": "castle"
+},
+{
+"art": "tower",
+"what": "tower"
+},
+{
+"art": "lighthouse",
+"what": "lighthouse"
+},
+{
+"art": "windmill",
+"what": "windmill"
+},
+{
+"art": "tunnel",
+"what": "tunnel"
+},
+{
+"art": "hut",
+"what": "hut"
+},
+{
+"art": "stall",
+"what": "stall (small Indonesian warung food stall)"
+},
+{
+"art": "swimming-pool",
+"what": "swimming pool"
+},
+{
+"art": "sports-field",
+"what": "sports field"
+},
+{
+"art": "circus",
+"what": "circus"
+},
+{
+"art": "campsite",
+"what": "campsite"
+},
+{
+"art": "morning",
+"what": "morning (sun rising with a rooster)"
+},
+{
+"art": "noon",
+"what": "noon (sun high over a house)"
+},
+{
+"art": "afternoon",
+"what": "afternoon (orange late-afternoon sun)"
+},
+{
+"art": "night",
+"what": "night (night sky with moon and stars)"
+},
+{
+"art": "day",
+"what": "day (a sunny day)"
+},
+{
+"art": "sunrise",
+"what": "sunrise"
+},
+{
+"art": "sunset",
+"what": "sunset"
+},
+{
+"art": "shadow",
+"what": "shadow"
+},
+{
+"art": "light",
+"what": "light (rays of light)"
+},
+{
+"art": "dark",
+"what": "dark (dark room with two eyes)"
+},
+{
+"art": "hot",
+"what": "hot (sweating sun)"
+},
+{
+"art": "cold",
+"what": "cold (shivering child in snow)"
+},
+{
+"art": "warm",
+"what": "warm (child with a warm blanket and cocoa)"
+},
+{
+"art": "flood",
+"what": "flood"
+}
+],
+[
+{
+"art": "earthquake",
+"what": "earthquake"
+},
+{
+"art": "puddle",
+"what": "puddle"
+},
+{
+"art": "dew",
+"what": "dew"
+},
+{
+"art": "bubble",
+"what": "bubble"
+},
+{
+"art": "seashell",
+"what": "seashell"
+},
+{
+"art": "coral",
+"what": "coral"
+},
+{
+"art": "pearl",
+"what": "pearl"
+},
+{
+"art": "gold",
+"what": "gold"
+},
+{
+"art": "silver",
+"what": "silver"
+},
+{
+"art": "diamond",
+"what": "diamond"
+},
+{
+"art": "crystal",
+"what": "crystal"
+},
+{
+"art": "wood",
+"what": "wood"
+},
+{
+"art": "log",
+"what": "log"
+},
+{
+"art": "nest",
+"what": "nest"
+},
+{
+"art": "feather",
+"what": "feather"
+},
+{
+"art": "tail",
+"what": "tail"
+},
+{
+"art": "wing",
+"what": "wing"
+},
+{
+"art": "horn",
+"what": "horn"
+},
+{
+"art": "paw",
+"what": "paw"
+},
+{
+"art": "beak",
+"what": "beak"
+},
+{
+"art": "fin",
+"what": "fin"
+},
+{
+"art": "spider-web",
+"what": "spider web"
+},
+{
+"art": "hive",
+"what": "hive"
+},
+{
+"art": "footprint",
+"what": "footprint"
+},
+{
+"art": "bicycle",
+"what": "bicycle"
+}
+],
+[
+{
+"art": "motorcycle",
+"what": "motorcycle"
+},
+{
+"art": "truck",
+"what": "truck"
+},
+{
+"art": "train",
+"what": "train"
+},
+{
+"art": "plane",
+"what": "plane"
+},
+{
+"art": "boat",
+"what": "boat"
+},
+{
+"art": "ship",
+"what": "ship"
+},
+{
+"art": "taxi",
+"what": "taxi"
+},
+{
+"art": "ambulance",
+"what": "ambulance"
+},
+{
+"art": "fire-truck",
+"what": "fire truck"
+},
+{
+"art": "police-car",
+"what": "police car"
+},
+{
+"art": "tractor",
+"what": "tractor"
+},
+{
+"art": "scooter",
+"what": "scooter"
+},
+{
+"art": "becak",
+"what": "becak (Indonesian becak pedicab)"
+},
+{
+"art": "angkot",
+"what": "angkot (Indonesian angkot minibus)"
+},
+{
+"art": "ojek",
+"what": "ojek (motorcycle taxi with driver and passenger)"
+},
+{
+"art": "bajaj",
+"what": "bajaj (three-wheeled bajaj)"
+},
+{
+"art": "delman",
+"what": "delman (horse-drawn delman cart)"
+},
+{
+"art": "canoe",
+"what": "canoe"
+},
+{
+"art": "raft",
+"what": "raft"
+},
+{
+"art": "submarine",
+"what": "submarine"
+},
+{
+"art": "hot-air-balloon",
+"what": "hot air balloon"
+},
+{
+"art": "parachute",
+"what": "parachute"
+},
+{
+"art": "skateboard",
+"what": "skateboard"
+},
+{
+"art": "roller-skates",
+"what": "roller skates"
+},
+{
+"art": "wheel",
+"what": "wheel"
+}
+],
+[
+{
+"art": "tire",
+"what": "tire"
+},
+{
+"art": "engine",
+"what": "engine"
+},
+{
+"art": "steering-wheel",
+"what": "steering wheel"
+},
+{
+"art": "seat-belt",
+"what": "seat belt"
+},
+{
+"art": "traffic-light",
+"what": "traffic light"
+},
+{
+"art": "road-sign",
+"what": "road sign"
+},
+{
+"art": "crosswalk",
+"what": "crosswalk"
+},
+{
+"art": "rail",
+"what": "rail (railway track)"
+},
+{
+"art": "anchor",
+"what": "anchor"
+},
+{
+"art": "oar",
+"what": "oar"
+},
+{
+"art": "garbage-truck",
+"what": "garbage truck"
+},
+{
+"art": "excavator",
+"what": "excavator"
+},
+{
+"art": "crane",
+"what": "crane (construction crane)"
+},
+{
+"art": "bulldozer",
+"what": "bulldozer"
+},
+{
+"art": "cable-car",
+"what": "cable car"
+},
+{
+"art": "jet",
+"what": "jet"
+},
+{
+"art": "spaceship",
+"what": "spaceship"
+},
+{
+"art": "satellite",
+"what": "satellite"
+},
+{
+"art": "speedboat",
+"what": "speedboat"
+},
+{
+"art": "ferry",
+"what": "ferry"
+},
+{
+"art": "circle",
+"what": "circle"
+},
+{
+"art": "square",
+"what": "square"
+},
+{
+"art": "triangle",
+"what": "triangle"
+},
+{
+"art": "rectangle",
+"what": "rectangle"
+},
+{
+"art": "oval",
+"what": "oval"
+}
+],
+[
+{
+"art": "cube",
+"what": "cube"
+},
+{
+"art": "line",
+"what": "line"
+},
+{
+"art": "dot",
+"what": "dot"
+},
+{
+"art": "arrow",
+"what": "arrow"
+},
+{
+"art": "cross",
+"what": "cross (a red X mark)"
+},
+{
+"art": "check-mark",
+"what": "check mark"
+},
+{
+"art": "yellow",
+"what": "yellow (yellow paint splash)"
+},
+{
+"art": "green",
+"what": "green (green paint splash)"
+},
+{
+"art": "purple",
+"what": "purple (purple paint splash)"
+},
+{
+"art": "pink",
+"what": "pink (pink paint splash)"
+},
+{
+"art": "brown",
+"what": "brown (brown paint splash)"
+},
+{
+"art": "black",
+"what": "black (black paint splash)"
+},
+{
+"art": "white",
+"what": "white (white paint splash with a grey outline)"
+},
+{
+"art": "gray",
+"what": "gray (gray paint splash)"
+},
+{
+"art": "colorful",
+"what": "colorful (many colours of paint)"
+},
+{
+"art": "four",
+"what": "four (four balloons)"
+},
+{
+"art": "five",
+"what": "five (five balloons)"
+},
+{
+"art": "six",
+"what": "six (six balloons)"
+},
+{
+"art": "seven",
+"what": "seven (seven balloons)"
+},
+{
+"art": "eight",
+"what": "eight (eight balloons)"
+},
+{
+"art": "nine",
+"what": "nine (nine balloons)"
+},
+{
+"art": "ten",
+"what": "ten (ten balloons)"
+},
+{
+"art": "zero",
+"what": "zero (an empty plate with nothing on it)"
+},
+{
+"art": "first",
+"what": "first (first place podium)"
+},
+{
+"art": "half",
+"what": "half (half a cake)"
+}
+],
+[
+{
+"art": "many",
+"what": "many (a big pile of many balls)"
+},
+{
+"art": "few",
+"what": "few (only two balls)"
+},
+{
+"art": "alphabet",
+"what": "alphabet (toy alphabet blocks)"
+},
+{
+"art": "word",
+"what": "word (a speech bubble)"
+},
+{
+"art": "number",
+"what": "number (counting on fingers)"
+},
+{
+"art": "story",
+"what": "story (open storybook with a castle rising from it)"
+},
+{
+"art": "song",
+"what": "song (music notes)"
+},
+{
+"art": "poem",
+"what": "poem (a scroll with a feather pen)"
+},
+{
+"art": "game",
+"what": "game (board game with dice)"
+},
+{
+"art": "test",
+"what": "test (a test paper with a pencil)"
+},
+{
+"art": "homework",
+"what": "homework"
+},
+{
+"art": "lesson",
+"what": "lesson"
+},
+{
+"art": "question",
+"what": "question"
+},
+{
+"art": "answer",
+"what": "answer (a light bulb over a raised hand)"
+},
+{
+"art": "idea",
+"what": "idea"
+},
+{
+"art": "dream",
+"what": "dream (sleeping child with a dream cloud)"
+},
+{
+"art": "name",
+"what": "name (a name tag)"
+},
+{
+"art": "music",
+"what": "music"
+},
+{
+"art": "dance",
+"what": "dance"
+},
+{
+"art": "sport",
+"what": "sport"
+},
+{
+"art": "soccer",
+"what": "soccer"
+},
+{
+"art": "badminton",
+"what": "badminton"
+},
+{
+"art": "basketball",
+"what": "basketball"
+},
+{
+"art": "volleyball",
+"what": "volleyball"
+},
+{
+"art": "tennis",
+"what": "tennis"
+}
+],
+[
+{
+"art": "swimming",
+"what": "swimming"
+},
+{
+"art": "karate",
+"what": "karate"
+},
+{
+"art": "pencak-silat",
+"what": "pencak silat (child doing Indonesian pencak silat)"
+},
+{
+"art": "chess",
+"what": "chess"
+},
+{
+"art": "hide-and-seek",
+"what": "hide and seek"
+},
+{
+"art": "jump-rope",
+"what": "jump rope"
+},
+{
+"art": "hopscotch",
+"what": "hopscotch"
+},
+{
+"art": "congklak",
+"what": "congklak (Indonesian congklak board game)"
+},
+{
+"art": "racket",
+"what": "racket"
+},
+{
+"art": "shuttlecock",
+"what": "shuttlecock"
+},
+{
+"art": "goal",
+"what": "goal (soccer goal)"
+},
+{
+"art": "winner",
+"what": "winner"
+},
+{
+"art": "race",
+"what": "race"
+},
+{
+"art": "holiday",
+"what": "holiday"
+},
+{
+"art": "birthday",
+"what": "birthday"
+},
+{
+"art": "wedding",
+"what": "wedding"
+},
+{
+"art": "fireworks",
+"what": "fireworks"
+},
+{
+"art": "parade",
+"what": "parade"
+},
+{
+"art": "picnic",
+"what": "picnic"
+},
+{
+"art": "camping",
+"what": "camping"
+},
+{
+"art": "trip",
+"what": "trip"
+},
+{
+"art": "puppet",
+"what": "puppet (Indonesian wayang shadow puppet)"
+},
+{
+"art": "storybook",
+"what": "storybook"
+},
+{
+"art": "dictionary",
+"what": "dictionary"
+},
+{
+"art": "walk",
+"what": "walk"
+}
+],
+[
+{
+"art": "sit",
+"what": "sit"
+},
+{
+"art": "stand",
+"what": "stand"
+},
+{
+"art": "read",
+"what": "read"
+},
+{
+"art": "write",
+"what": "write"
+},
+{
+"art": "draw",
+"what": "draw"
+},
+{
+"art": "sing",
+"what": "sing"
+},
+{
+"art": "play",
+"what": "play"
+},
+{
+"art": "swim",
+"what": "swim"
+},
+{
+"art": "climb",
+"what": "climb"
+},
+{
+"art": "cook",
+"what": "cook"
+},
+{
+"art": "wash",
+"what": "wash"
+},
+{
+"art": "clean",
+"what": "clean"
+},
+{
+"art": "sweep",
+"what": "sweep"
+},
+{
+"art": "brush-teeth",
+"what": "brush teeth"
+},
+{
+"art": "bathe",
+"what": "bathe"
+},
+{
+"art": "drink",
+"what": "drink"
+},
+{
+"art": "cry",
+"what": "cry"
+},
+{
+"art": "laugh",
+"what": "laugh"
+},
+{
+"art": "shout",
+"what": "shout"
+},
+{
+"art": "whisper",
+"what": "whisper"
+},
+{
+"art": "talk",
+"what": "talk"
+},
+{
+"art": "listen",
+"what": "listen"
+},
+{
+"art": "look",
+"what": "look"
+},
+{
+"art": "smell",
+"what": "smell (child smelling a flower)"
+},
+{
+"art": "touch",
+"what": "touch"
+}
+],
+[
+{
+"art": "taste",
+"what": "taste"
+},
+{
+"art": "think",
+"what": "think"
+},
+{
+"art": "learn",
+"what": "learn"
+},
+{
+"art": "teach",
+"what": "teach"
+},
+{
+"art": "count",
+"what": "count"
+},
+{
+"art": "open",
+"what": "open (an open door)"
+},
+{
+"art": "close",
+"what": "close (a closed door)"
+},
+{
+"art": "push",
+"what": "push"
+},
+{
+"art": "pull",
+"what": "pull"
+},
+{
+"art": "throw",
+"what": "throw"
+},
+{
+"art": "catch",
+"what": "catch"
+},
+{
+"art": "kick",
+"what": "kick"
+},
+{
+"art": "carry",
+"what": "carry"
+},
+{
+"art": "lift",
+"what": "lift"
+},
+{
+"art": "give",
+"what": "give"
+},
+{
+"art": "take",
+"what": "take"
+},
+{
+"art": "buy",
+"what": "buy"
+},
+{
+"art": "sell",
+"what": "sell"
+},
+{
+"art": "pay",
+"what": "pay"
+},
+{
+"art": "help",
+"what": "help"
+},
+{
+"art": "hug",
+"what": "hug"
+},
+{
+"art": "clap",
+"what": "clap"
+},
+{
+"art": "point",
+"what": "point"
+},
+{
+"art": "wake-up",
+"what": "wake up"
+},
+{
+"art": "yawn",
+"what": "yawn"
+}
+],
+[
+{
+"art": "hide",
+"what": "hide"
+},
+{
+"art": "seek",
+"what": "seek"
+},
+{
+"art": "find",
+"what": "find"
+},
+{
+"art": "wait",
+"what": "wait"
+},
+{
+"art": "hurry",
+"what": "hurry"
+},
+{
+"art": "stop",
+"what": "stop (a stop hand sign)"
+},
+{
+"art": "go",
+"what": "go (child walking away with a backpack)"
+},
+{
+"art": "come",
+"what": "come (child arriving at a door)"
+},
+{
+"art": "enter",
+"what": "enter"
+},
+{
+"art": "exit",
+"what": "exit"
+},
+{
+"art": "up",
+"what": "up (arrow pointing up with a child climbing stairs)"
+},
+{
+"art": "down",
+"what": "down (arrow pointing down with a child going down stairs)"
+},
+{
+"art": "ride",
+"what": "ride"
+},
+{
+"art": "drive",
+"what": "drive"
+},
+{
+"art": "sail",
+"what": "sail"
+},
+{
+"art": "plant",
+"what": "plant"
+},
+{
+"art": "pick",
+"what": "pick"
+},
+{
+"art": "dig",
+"what": "dig"
+},
+{
+"art": "build",
+"what": "build"
+},
+{
+"art": "fix",
+"what": "fix"
+},
+{
+"art": "cut",
+"what": "cut"
+},
+{
+"art": "paste",
+"what": "paste"
+},
+{
+"art": "fold",
+"what": "fold"
+},
+{
+"art": "sew",
+"what": "sew"
+},
+{
+"art": "pour",
+"what": "pour"
+}
+],
+[
+{
+"art": "stir",
+"what": "stir"
+},
+{
+"art": "bake",
+"what": "bake"
+},
+{
+"art": "fry",
+"what": "fry"
+},
+{
+"art": "boil",
+"what": "boil"
+},
+{
+"art": "feed",
+"what": "feed"
+},
+{
+"art": "share",
+"what": "share"
+},
+{
+"art": "pray",
+"what": "pray"
+},
+{
+"art": "greet",
+"what": "greet"
+},
+{
+"art": "thanks",
+"what": "thanks"
+},
+{
+"art": "sorry",
+"what": "sorry"
+},
+{
+"art": "please",
+"what": "please"
+},
+{
+"art": "yes",
+"what": "yes (child nodding with a green check)"
+},
+{
+"art": "no",
+"what": "no (child shaking head with a red X)"
+},
+{
+"art": "hello",
+"what": "hello"
+},
+{
+"art": "goodbye",
+"what": "goodbye"
+},
+{
+"art": "good-morning",
+"what": "good morning"
+},
+{
+"art": "good-night",
+"what": "good night"
+},
+{
+"art": "welcome",
+"what": "welcome"
+},
+{
+"art": "win",
+"what": "win"
+},
+{
+"art": "lose",
+"what": "lose"
+},
+{
+"art": "try",
+"what": "try"
+},
+{
+"art": "practice",
+"what": "practice"
+},
+{
+"art": "type",
+"what": "type"
+},
+{
+"art": "click",
+"what": "click (a finger clicking a computer mouse)"
+},
+{
+"art": "call",
+"what": "call"
+}
+],
+[
+{
+"art": "send",
+"what": "send"
+},
+{
+"art": "sneeze",
+"what": "sneeze"
+},
+{
+"art": "cough",
+"what": "cough"
+},
+{
+"art": "blow",
+"what": "blow"
+},
+{
+"art": "bite",
+"what": "bite"
+},
+{
+"art": "chew",
+"what": "chew"
+},
+{
+"art": "lick",
+"what": "lick"
+},
+{
+"art": "stretch",
+"what": "stretch"
+},
+{
+"art": "crawl",
+"what": "crawl"
+},
+{
+"art": "roll",
+"what": "roll"
+},
+{
+"art": "spin",
+"what": "spin"
+},
+{
+"art": "knock",
+"what": "knock"
+},
+{
+"art": "measure",
+"what": "measure"
+},
+{
+"art": "weigh",
+"what": "weigh"
+},
+{
+"art": "choose",
+"what": "choose"
+},
+{
+"art": "tidy",
+"what": "tidy"
+},
+{
+"art": "rest",
+"what": "rest"
+},
+{
+"art": "exercise",
+"what": "exercise"
+},
+{
+"art": "small",
+"what": "small (a tiny mouse next to a big ball)"
+},
+{
+"art": "tall",
+"what": "tall (a tall giraffe next to a short child)"
+},
+{
+"art": "short",
+"what": "short (a short pencil next to a long one, arrow on the short one)"
+},
+{
+"art": "long",
+"what": "long (a very long snake)"
+},
+{
+"art": "thin",
+"what": "thin (a thin book)"
+},
+{
+"art": "thick",
+"what": "thick (a very thick book)"
+},
+{
+"art": "heavy",
+"what": "heavy"
+}
+],
+[
+{
+"art": "fast",
+"what": "fast"
+},
+{
+"art": "slow",
+"what": "slow"
+},
+{
+"art": "new",
+"what": "new (a shiny new toy with sparkles)"
+},
+{
+"art": "old",
+"what": "old (an old worn teddy bear with patches)"
+},
+{
+"art": "young",
+"what": "young"
+},
+{
+"art": "dirty",
+"what": "dirty"
+},
+{
+"art": "wet",
+"what": "wet"
+},
+{
+"art": "dry",
+"what": "dry"
+},
+{
+"art": "full",
+"what": "full (a full glass)"
+},
+{
+"art": "empty",
+"what": "empty (an empty jar)"
+},
+{
+"art": "hard",
+"what": "hard (a hammer bouncing off a rock)"
+},
+{
+"art": "soft",
+"what": "soft (a soft fluffy pillow)"
+},
+{
+"art": "sweet",
+"what": "sweet"
+},
+{
+"art": "sour",
+"what": "sour"
+},
+{
+"art": "salty",
+"what": "salty"
+},
+{
+"art": "bitter",
+"what": "bitter"
+},
+{
+"art": "spicy",
+"what": "spicy"
+},
+{
+"art": "delicious",
+"what": "delicious"
+},
+{
+"art": "hungry",
+"what": "hungry"
+},
+{
+"art": "thirsty",
+"what": "thirsty"
+},
+{
+"art": "sleepy",
+"what": "sleepy"
+},
+{
+"art": "tired",
+"what": "tired"
+},
+{
+"art": "sick",
+"what": "sick"
+},
+{
+"art": "healthy",
+"what": "healthy"
+},
+{
+"art": "strong",
+"what": "strong"
+}
+],
+[
+{
+"art": "weak",
+"what": "weak"
+},
+{
+"art": "brave",
+"what": "brave"
+},
+{
+"art": "scared",
+"what": "scared"
+},
+{
+"art": "angry",
+"what": "angry"
+},
+{
+"art": "shy",
+"what": "shy"
+},
+{
+"art": "proud",
+"what": "proud"
+},
+{
+"art": "surprised",
+"what": "surprised"
+},
+{
+"art": "confused",
+"what": "confused"
+},
+{
+"art": "bored",
+"what": "bored"
+},
+{
+"art": "excited",
+"what": "excited"
+},
+{
+"art": "calm",
+"what": "calm"
+},
+{
+"art": "kind",
+"what": "kind"
+},
+{
+"art": "good",
+"what": "good (a gold star and a thumbs up)"
+},
+{
+"art": "bad",
+"what": "bad (a thumbs down)"
+},
+{
+"art": "naughty",
+"what": "naughty"
+},
+{
+"art": "smart",
+"what": "smart"
+},
+{
+"art": "funny",
+"what": "funny"
+},
+{
+"art": "beautiful",
+"what": "beautiful"
+},
+{
+"art": "handsome",
+"what": "handsome"
+},
+{
+"art": "cute",
+"what": "cute"
+},
+{
+"art": "rich",
+"what": "rich"
+},
+{
+"art": "noisy",
+"what": "noisy"
+},
+{
+"art": "quiet",
+"what": "quiet (child with a finger on lips)"
+},
+{
+"art": "bright",
+"what": "bright"
+},
+{
+"art": "same",
+"what": "same (two identical socks)"
+}
+],
+[
+{
+"art": "different",
+"what": "different (two different socks)"
+},
+{
+"art": "correct",
+"what": "correct (a big green check mark on paper)"
+},
+{
+"art": "wrong",
+"what": "wrong (a big red X on paper)"
+},
+{
+"art": "left",
+"what": "left (an arrow pointing left)"
+},
+{
+"art": "right",
+"what": "right (an arrow pointing right)"
+},
+{
+"art": "near",
+"what": "near"
+},
+{
+"art": "far",
+"what": "far"
+},
+{
+"art": "inside",
+"what": "inside (a cat inside a box)"
+},
+{
+"art": "outside",
+"what": "outside (a cat outside a box)"
+},
+{
+"art": "above",
+"what": "above (a bird above a table)"
+},
+{
+"art": "below",
+"what": "below (a cat below a table)"
+},
+{
+"art": "front",
+"what": "front"
+},
+{
+"art": "behind",
+"what": "behind"
+},
+{
+"art": "between",
+"what": "between (a cat between two boxes)"
+},
+{
+"art": "beside",
+"what": "beside"
+},
+{
+"art": "low",
+"what": "low"
+},
+{
+"art": "deep",
+"what": "deep (a deep well)"
+},
+{
+"art": "shallow",
+"what": "shallow (a child standing in shallow water)"
+},
+{
+"art": "wide",
+"what": "wide"
+},
+{
+"art": "narrow",
+"what": "narrow"
+},
+{
+"art": "round",
+"what": "round"
+},
+{
+"art": "flat",
+"what": "flat"
+},
+{
+"art": "sharp",
+"what": "sharp"
+},
+{
+"art": "smooth",
+"what": "smooth"
+},
+{
+"art": "rough",
+"what": "rough"
+}
+],
+[
+{
+"art": "sticky",
+"what": "sticky"
+},
+{
+"art": "slippery",
+"what": "slippery"
+},
+{
+"art": "broken",
+"what": "broken"
+},
+{
+"art": "busy",
+"what": "busy"
+},
+{
+"art": "lazy",
+"what": "lazy"
+},
+{
+"art": "diligent",
+"what": "diligent"
+},
+{
+"art": "careful",
+"what": "careful"
+},
+{
+"art": "polite",
+"what": "polite"
+},
+{
+"art": "honest",
+"what": "honest"
+},
+{
+"art": "friendly",
+"what": "friendly"
+},
+{
+"art": "lonely",
+"what": "lonely"
+},
+{
+"art": "lucky",
+"what": "lucky"
+},
+{
+"art": "ready",
+"what": "ready"
+},
+{
+"art": "late",
+"what": "late"
+},
+{
+"art": "last",
+"what": "last"
+},
+{
+"art": "next",
+"what": "next"
+},
+{
+"art": "favorite",
+"what": "favorite"
+},
+{
+"art": "special",
+"what": "special"
+},
+{
+"art": "magic",
+"what": "magic"
+},
+{
+"art": "secret",
+"what": "secret"
+},
+{
+"art": "today",
+"what": "today (calendar with today circled)"
+},
+{
+"art": "tomorrow",
+"what": "tomorrow (calendar with an arrow to the next day)"
+},
+{
+"art": "yesterday",
+"what": "yesterday (calendar with an arrow to the day before)"
+},
+{
+"art": "week",
+"what": "week"
+},
+{
+"art": "month",
+"what": "month"
+}
+],
+[
+{
+"art": "year",
+"what": "year"
+},
+{
+"art": "minute",
+"what": "minute"
+},
+{
+"art": "north",
+"what": "north (compass pointing north)"
+},
+{
+"art": "south",
+"what": "south (compass pointing south)"
+},
+{
+"art": "east",
+"what": "east (compass pointing east)"
+},
+{
+"art": "west",
+"what": "west (compass pointing west)"
+},
+{
+"art": "country",
+"what": "country"
+},
+{
+"art": "language",
+"what": "language"
+},
+{
+"art": "news",
+"what": "news"
+},
+{
+"art": "sound",
+"what": "sound"
+},
+{
+"art": "color",
+"what": "color"
+},
+{
+"art": "shape",
+"what": "shape"
+},
+{
+"art": "size",
+"what": "size"
+},
+{
+"art": "price",
+"what": "price"
+},
+{
+"art": "peace",
+"what": "peace"
+},
+{
+"art": "time",
+"what": "time"
+},
+{
+"art": "weather",
+"what": "weather"
+},
+{
+"art": "air",
+"what": "air"
+},
+{
+"art": "joke",
+"what": "joke"
+},
+{
+"art": "riddle",
+"what": "riddle"
+},
+{
+"art": "surprise",
+"what": "surprise"
+},
+{
+"art": "promise",
+"what": "promise"
+},
+{
+"art": "rule",
+"what": "rule"
+},
+{
+"art": "turn",
+"what": "turn"
+},
+{
+"art": "queue",
+"what": "queue"
+}
+],
+[
+{
+"art": "piece",
+"what": "piece"
+},
+{
+"art": "pair",
+"what": "pair"
+},
+{
+"art": "group",
+"what": "group"
+},
+{
+"art": "row",
+"what": "row"
+},
+{
+"art": "corner",
+"what": "corner"
+},
+{
+"art": "middle",
+"what": "middle"
+},
+{
+"art": "edge",
+"what": "edge"
+},
+{
+"art": "hole",
+"what": "hole"
+},
+{
+"art": "knot",
+"what": "knot"
+},
+{
+"art": "spot",
+"what": "spot"
+},
+{
+"art": "pattern",
+"what": "pattern"
+},
+{
+"art": "energy",
+"what": "energy"
+},
+{
+"art": "electricity",
+"what": "electricity"
+},
+{
+"art": "internet",
+"what": "internet"
+},
+{
+"art": "password",
+"what": "password"
+},
+{
+"art": "email",
+"what": "email"
+},
+{
+"art": "message",
+"what": "message"
+},
+{
+"art": "video",
+"what": "video"
+},
+{
+"art": "cartoon",
+"what": "cartoon"
+},
+{
+"art": "movie",
+"what": "movie"
+}
+]
+]
