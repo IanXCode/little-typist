@@ -119,6 +119,7 @@ function towerLoop() {
       if (el) el.style.height = 3000 + g.lava * FLOOR_H + 'px';
       const tw = document.getElementById('tower');
       if (tw) tw.classList.toggle('danger', gap < 1.6);
+      Music.boost = gap < 1.6 ? 1.3 : 1; // the tune speeds up when the lava is close
       if (gap < 1.6 && !g.warned) { g.warned = true; Snd.alarm(); setTimeout(() => { g.warned = false; }, 1400); }
       const m = document.querySelector('#tmeter .lfill');
       if (m) m.style.height = Math.max(0, Math.min(100, (g.lava / g.height) * 100)) + '%';

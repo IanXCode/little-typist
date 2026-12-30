@@ -71,6 +71,7 @@ function topbar(title, backTo) {
     <div class="top-title">${title || ''}</div>
     <div class="top-r">
       <button class="btn ghost" data-act="lang" title="Bahasa / Language"><span class="langdot ${L()}"></span>${t('language')}</button>
+      ${ui.screen === 'game' ? `<button class="btn ghost icon ${Store.data.music === false ? 'muted' : ''}" data-act="music" title="${t('music')}"><b class="note">♪</b></button>` : ''}
       <button class="btn ghost icon" data-act="sound" title="${Store.data.sound ? t('soundOn') : t('soundOff')}">${SPEAKER(Store.data.sound)}</button>
     </div>
   </header>`;
@@ -736,6 +737,7 @@ document.addEventListener('click', e => {
   const act = el.dataset.act;
   const v = el.dataset.v;
   if (act === 'lang') { Store.data.lang = other(L()); Store.save(); render(); if (run && run.prompts && run.stage !== 'result') announce(); }
+  else if (act === 'music') { Store.data.music = Store.data.music === false; Store.save(); render(); }
   else if (act === 'sound') { Store.data.sound = !Store.data.sound; Store.save(); if (!Store.data.sound) Voice.stop(); render(); }
   else if (act === 'profiles') go('profiles');
   else if (act === 'map') go('map');

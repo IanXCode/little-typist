@@ -87,6 +87,7 @@ function gobStartWave() {
   g.gap = g.perKey * Math.max(1.0, 2.6 * Math.pow(0.95, g.wave - 1));
   g.cross = Math.min(34000, Math.max(9000, g.perKey * 10)) / Math.min(2, 1 + 0.05 * (g.wave - 1)) * (1 + 0.1 * gobData(Store.profile()).up.mud);
   Snd.horn();
+  Music.boost = Math.min(1.35, 1 + 0.025 * (g.wave - 1)); // a touch faster every wave
   gobBanner(t('gobWave', { n: g.wave }));
   gobHud();
 }

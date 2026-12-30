@@ -602,7 +602,7 @@ td .stars { font-size: 16px; }
 @keyframes gshake { 20% { translate: -6px 0; rotate: -2deg; } 50% { translate: 5px 0; rotate: 2deg; } 80% { translate: -3px 0; } }
 .gcastle.fall { animation: gfall 1.6s ease-in forwards; }
 @keyframes gfall { 20% { rotate: -4deg; } 40% { rotate: 5deg; } 100% { translate: 0 130px; rotate: -12deg; scale: 1 .5; opacity: 0; } }
-.archer { --a: 100px; position: absolute; left: 116px; bottom: calc(14% + 188px); width: var(--a); height: var(--a); z-index: 5; background: url(../assets/art/gob-archer.webp?v=1) 0 0 / calc(var(--a) * 4) var(--a) no-repeat; }
+.archer { --a: 100px; position: absolute; left: 116px; bottom: calc(14% + 188px); width: var(--a); height: var(--a); z-index: 5; background: url(../assets/art/gob-archer.webp?v=2) 0 0 / calc(var(--a) * 4) var(--a) no-repeat; }
 .archer.fall { animation: gfall 1.4s ease-in forwards; }
 #gobs, #arrows { position: absolute; inset: 0; pointer-events: none; }
 #arrows { z-index: 900; }
@@ -649,3 +649,6 @@ td .stars { font-size: 16px; }
 .gobdeck .kb { zoom: .74; }
 .key.want { border-color: #e09a00; box-shadow: 0 0 0 4px rgba(255, 196, 0, .55); z-index: 1; }
 .tpanel.gobpanel { max-width: 720px; margin: 0 auto; }
+
+.btn.icon .note { font-size: 22px; line-height: 1; }
+.btn.icon.muted .note { opacity: .35; text-decoration: line-through; }

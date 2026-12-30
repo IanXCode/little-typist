@@ -112,6 +112,7 @@ const Amb = {
     }
   },
   set(scene) {
+    Music.set(scene);
     if (!Store.data.sound) scene = null;
     if (scene === this.scene) return;
     this.nodes.forEach(n => { try { n.stop(); } catch (e) { /* already stopped */ } });
