@@ -17,7 +17,6 @@ const GOB_UP = {
   mud: { cost: [30, 60, 100], icon: 'mud' },          // goblins walk slower
 };
 const FIRE_RUN = [0, 8, 6, 4];
-const GOB_H = 440;
 
 function gobData(p) {
   p.games = p.games || {};
@@ -43,6 +42,7 @@ function startGoblins() {
     newest: newest.replace(/[\n\b\t ]/g, ''),
     perKey: Math.min(5000, Math.max(600, perKey)),
     wave: Math.max(1, Math.floor(d.best / 2)), // returning players skip the slow start
+    kb: { pool: lv.pool, shift: lv.shiftOk, nums: /[0-9!]/.test(lv.pool), full: /[\n\b]/.test(lv.pool) }, H: 440,
     maxHp: 8 + 2 * d.up.wall, gobs: [], queue: [], uid: 0,
   };
   game.hp = game.maxHp;
@@ -55,7 +55,7 @@ function startGoblins() {
 function gobPos(g, x, lane) {
   return {
     x: 188 + x * (g.W - 188 + 60),
-    y: GOB_H * 0.83 - Math.sin(x * Math.PI * 2.2) * GOB_H * 0.06 - x * GOB_H * 0.12 + (lane || 0),
+    y: g.H * 0.83 - Math.sin(x * Math.PI * 2.2) * g.H * 0.06 - x * g.H * 0.12 + (lane || 0),
   };
 }
 function gobPath() {
@@ -63,8 +63,9 @@ function gobPath() {
   const f = document.getElementById('gfield');
   if (!f) return;
   g.W = f.clientWidth;
+  g.H = f.clientHeight;
   const pts = Array.from({ length: 41 }, (_, i) => { const p = gobPos(g, i / 40 * 1.1 - 0.02); return `${p.x.toFixed(1)},${(p.y - 4).toFixed(1)}`; }).join(' ');
-  document.getElementById('gpath').innerHTML = `<svg width="${g.W}" height="${GOB_H}"><polyline points="${pts}" fill="none" stroke="#c9a56b" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts}" fill="none" stroke="#e6c98f" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts}" fill="none" stroke="#d9b877" stroke-width="3" stroke-dasharray="3 26" stroke-linecap="round"/></svg>`;
+  document.getElementById('gpath').innerHTML = `<svg width="${g.W}" height="${g.H}"><polyline points="${pts}" fill="none" stroke="#c9a56b" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts}" fill="none" stroke="#e6c98f" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${pts}" fill="none" stroke="#d9b877" stroke-width="3" stroke-dasharray="3 26" stroke-linecap="round"/></svg>`;
 }
 function gobWave(n) {
   const list = [];
@@ -162,8 +163,9 @@ function gobLoop() {
         if (o.x <= 0) gobBreach(o);
       });
       const front = gobLive(g)[0];
-      if ((front && front.id) !== g.frontId) {
-        g.frontId = front && front.id;
+      const sig = gobLive(g).map(o => o.id + o.need).join(' ') + g.missed;
+      if (sig !== g.frontId) {
+        g.frontId = sig;
         g.gobs.forEach(o => o.el.classList.toggle('front', o === front));
         gobDeck();
       }
@@ -200,7 +202,7 @@ function gobArrow(tx, ty, fire, then) {
     a.src = `assets/art/${fire ? 'g-firearrow' : 'g-arrow'}.webp`;
     a.className = 'arrow';
     box.appendChild(a);
-    const sx = 196, sy = 140;
+    const sx = 196, sy = g.H * 0.86 - 238;
     const ang = Math.atan2(ty - sy, tx - sx) * 180 / Math.PI;
     const dist = Math.hypot(tx - sx, ty - sy);
     const ms = 110 + dist * 0.22;
@@ -251,6 +253,8 @@ function gobKey(key) {
   if (!live.length) return;
   const o = live.find(x => x.need === key);
   g.total++;
+  const pressed = kbKey(key);
+  if (pressed) { pressed.classList.remove('hit', 'wrong'); void pressed.offsetWidth; pressed.classList.add(o ? 'hit' : 'wrong'); }
   if (o) {
     g.right++; g.streak++;
     if (g.missed) { g.missed = false; gobDeck(); }
@@ -324,7 +328,13 @@ function gobDeck() {
   const box = document.getElementById('deck');
   if (!box) return;
   const front = g.stage === 'fight' && gobLive(g)[0];
-  box.innerHTML = `<p class="hand" id="ghint">${front && g.missed ? `<b class="gk">${esc(front.need)}</b> ${handHint(front.need)}` : '&nbsp;'}</p>`;
+  const hint = document.getElementById('ghint');
+  if (hint) hint.innerHTML = front && g.missed ? `<b class="gk">${esc(front.need)}</b> ${handHint(front.need)}` : '&nbsp;';
+  // on the keyboard: a gold ring on every key a goblin is carrying; after a miss the nearest one pulses
+  box.querySelectorAll('.key.want, .key.target').forEach(e => e.classList.remove('want', 'target'));
+  if (g.stage !== 'fight') return;
+  gobLive(g).forEach(o => { const k = kbKey(o.need); if (k) k.classList.add('want'); });
+  if (front && g.missed) { const k = kbKey(front.need); if (k) k.classList.add('target'); }
 }
 function gobCleared() {
   const g = game;
@@ -402,9 +412,10 @@ function renderGoblins() {
           <div class="gbanner" id="gbanner"></div>` : ''}
         ${panel}
       </div>
-      <div class="deck" id="deck"></div>
+      <div class="deck gobdeck" id="deck"><p class="hand" id="ghint">&nbsp;</p>${keyboardHTML(g.kb)}</div>
     </main>`;
   Amb.set('field');
   gobPath();
   if (playing) { g.gobs.forEach(o => document.getElementById('gobs').appendChild(o.el)); g.frontId = null; gobHud(); gobStreak(); gobDeck(); }
 }
+window.addEventListener('resize', () => { if (game && game.type === 'goblin') gobPath(); });
