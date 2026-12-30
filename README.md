@@ -7,7 +7,7 @@ A touch-typing game for young children, in English and Indonesian.
 - Starts with finding the bumps on F and J, then adds a few keys per level, with a test to unlock each one.
 - Every key and word has a picture and is spoken in both languages.
 - Covers the whole keyboard: letters, Shift, punctuation, numbers, Enter, Backspace, and bonus symbol levels.
-- Two mini games (pirate battle and lava tower) that use only the keys the player has learned.
+- Three mini games (pirate battle, lava tower and goblin defense) that use only the keys the player has learned.
 - A parents' report card, behind a small sum.
 
 ## Play

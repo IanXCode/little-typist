@@ -284,6 +284,21 @@ const TEXT = {
     towerWinShort: 'You reached the top!',
     towerLoseShort: 'Ouch, hot, hot, hot!',
     towerNext: 'Next tower',
+    gobTitle: 'Goblin defense',
+    gobHow: 'Goblins are marching to the castle. Type the key above a goblin to shoot it. A wrong key and your arrow misses. The big hobgoblin carries a whole word!',
+    gobSay: 'Defend the castle! Type the key above a goblin to shoot it.',
+    gobGo: 'Defend the castle',
+    gobWave: 'Wave {n}',
+    gobClear: 'Wave cleared!',
+    gobLose: "Oh no, the goblins got into the castle! Let's try again!",
+    gobLoseShort: 'The goblins got in!',
+    gobBest: 'best: wave {n}',
+    gobStats: '{n} goblins sent home',
+    gobShop: 'Upgrade your archer',
+    gup_bow: 'Strong bow', gup_bow_d: 'A hit pushes the goblin back',
+    gup_fire: 'Fire arrows', gup_fire_d: '{n} right keys in a row: a fire arrow hits two goblins',
+    gup_wall: 'Thick walls', gup_wall_d: '+2 castle hearts',
+    gup_mud: 'Sticky mud', gup_mud_d: 'Goblins walk slower',
     harbor: 'Harbor',
     voy_bay: 'Sunny bay', voy_storm: 'Stormy sea', voy_red: 'Red sea journey',
     battles: '{n} battles',
@@ -427,6 +442,21 @@ const TEXT = {
     towerWinShort: 'Kamu sampai di puncak!',
     towerLoseShort: 'Aduh, panas, panas, panas!',
     towerNext: 'Menara berikutnya',
+    gobTitle: 'Serbuan goblin',
+    gobHow: 'Para goblin berjalan menuju kastil. Ketik tombol di atas goblin untuk memanahnya. Kalau salah ketik, panahmu meleset. Hobgoblin besar membawa satu kata penuh!',
+    gobSay: 'Jaga kastilnya! Ketik tombol di atas goblin untuk memanahnya.',
+    gobGo: 'Jaga kastil',
+    gobWave: 'Gelombang {n}',
+    gobClear: 'Gelombang selesai!',
+    gobLose: 'Aduh, para goblin masuk ke kastil! Ayo coba lagi!',
+    gobLoseShort: 'Para goblin masuk!',
+    gobBest: 'terbaik: gelombang {n}',
+    gobStats: '{n} goblin diusir',
+    gobShop: 'Tingkatkan pemanahmu',
+    gup_bow: 'Busur kuat', gup_bow_d: 'Panah mendorong goblin mundur',
+    gup_fire: 'Panah api', gup_fire_d: '{n} tombol benar berturut-turut: panah api mengenai dua goblin',
+    gup_wall: 'Tembok tebal', gup_wall_d: '+2 nyawa kastil',
+    gup_mud: 'Lumpur lengket', gup_mud_d: 'Goblin berjalan lebih lambat',
     harbor: 'Pelabuhan',
     voy_bay: 'Teluk cerah', voy_storm: 'Laut badai', voy_red: 'Perjalanan laut merah',
     battles: '{n} pertempuran',
@@ -543,7 +573,7 @@ function spokenList() {
   const out = [];
   for (const lang of ['en', 'id']) {
     const T = TEXT[lang];
-    ['nameSay', 'whoPlays', 'bumpsHow', 'bumpsAgain', 'hiddenSay', 'preTestSay', 'preTestLook', 'pirateSay', 'pirateBoss', 'stormAhead', 'redAhead', 'towerSay', 'towerWin', 'towerLose', 'pirateWin', 'pirateLose', 'passed', 'failed', 'shiftHow', 'reachSay', 'shiftKey', 'spaceKey', 'allDone']
+    ['nameSay', 'whoPlays', 'bumpsHow', 'bumpsAgain', 'hiddenSay', 'preTestSay', 'preTestLook', 'pirateSay', 'pirateBoss', 'stormAhead', 'redAhead', 'towerSay', 'towerWin', 'towerLose', 'gobSay', 'gobClear', 'gobLose', 'pirateWin', 'pirateLose', 'passed', 'failed', 'shiftHow', 'reachSay', 'shiftKey', 'spaceKey', 'allDone']
       .forEach(k => out.push({ lang, text: T[k] }));
     T.counts.forEach(text => out.push({ lang, text }));
     (LETTERS + Object.keys(KEYINFO).filter(k => !/[a-z ]/.test(k)).join('')).split('').forEach(c => out.push({ lang, text: letterSay(c, lang) }));

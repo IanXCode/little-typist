@@ -83,6 +83,10 @@ const Snd = {
   },
   sink() { this.slide(260, 60, 1.6, 'sine', 0.14); for (let i = 0; i < 7; i++) this.slide(300 + Math.random() * 500, 900 + Math.random() * 600, 0.09, 'sine', 0.06, 0.2 + i * 0.22); this.noise({ type: 'bandpass', from: 900, to: 200, dur: 1.8, gain: 0.2, attack: 0.3 }); },
   fanfare() { [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => Sfx.tone(f, i * 0.13, i === 6 ? 0.6 : 0.2, 'triangle', 0.12)); this.coin(4); },
+  twang() { this.slide(260, 140, 0.12, 'triangle', 0.09); this.noise({ type: 'highpass', from: 2600, dur: 0.08, gain: 0.07 }); },
+  thunk() { this.noise({ from: 900, to: 220, dur: 0.1, gain: 0.3 }); },
+  pop() { this.slide(520, 170, 0.22, 'square', 0.05); this.noise({ type: 'highpass', from: 1800, dur: 0.16, gain: 0.1 }); },
+  horn() { Sfx.tone(196, 0, 0.32, 'sawtooth', 0.05); Sfx.tone(262, 0.3, 0.5, 'sawtooth', 0.05); },
   jump() { this.slide(330, 720, 0.16, 'triangle', 0.1); },
   fall() { this.slide(520, 120, 0.4, 'sawtooth', 0.07); },
   crumble() { this.noise({ from: 1400, to: 200, dur: 0.35, gain: 0.3 }); this.noise({ type: 'highpass', from: 3000, dur: 0.1, gain: 0.1 }); },
@@ -115,8 +119,9 @@ const Amb = {
     this.scene = scene;
     if (!scene) return;
     try {
-      if (scene !== 'lava') this.loop('lowpass', 480, scene === 'day' ? 0.035 : 0.07, 0.13);
+      if (scene !== 'lava' && scene !== 'field') this.loop('lowpass', 480, scene === 'day' ? 0.035 : 0.07, 0.13);
       if (scene === 'storm') { this.loop('highpass', 3200, 0.03); this.loop('bandpass', 520, 0.05, 0.21, 2); }
+      if (scene === 'field') this.loop('bandpass', 700, 0.018, 0.2, 0.8);
       if (scene === 'lava') { this.loop('lowpass', 110, 0.14, 0.4); this.loop('bandpass', 260, 0.05, 1.3, 3); }
       if (scene === 'red') { this.loop('bandpass', 300, 0.07, 0.17, 2); this.loop('lowpass', 90, 0.12, 0.31); }
     } catch (e) { this.scene = null; }
@@ -347,6 +352,7 @@ function pirateMiss() {
 function gameKey(key) {
   const g = game;
   if (g && g.type === 'tower') return towerKey(key);
+  if (g && g.type === 'goblin') return gobKey(key);
   if (!g || g.stage !== 'fight' || g.busy || !g.chunk) return;
   const want = g.chunk.text[g.ci];
   const tile = document.querySelector(`#deck .tile[data-i="${g.ci}"]`);
@@ -486,6 +492,7 @@ function renderGame() {
   const p = Store.profile();
   if (!g || !p) { ui.screen = 'map'; return render(); }
   if (g.type === 'tower') return renderTower();
+  if (g.type === 'goblin') return renderGoblins();
   const d = gameData(p);
   const foe = g.foes && g.foes[g.foeIdx];
   const battle = g.stage === 'fight' || g.stage === 'sail';
@@ -583,5 +590,9 @@ function gamesHTML(p) {
     <button class="gm lavagm ${towerOpen(p) ? '' : 'locked'}" data-act="tower" ${towerOpen(p) ? '' : 'aria-disabled="true"'}>
       <span class="gm-i">${art(towerOpen(p) ? 'volcano' : 'lock', '')}</span>
       <span class="gm-t"><b>${t('towerTitle')}</b><small>${towerOpen(p) ? `${art('stairs', '', 'sm')} ${t('towerBest', { n: towerData(p).best })}` : t('bonusLocked', { n: LEVELS.findIndex(lv => lv.id === TOWER_GATE) + 1 })}</small></span>
+    </button>
+    <button class="gm gobgm ${gobOpen(p) ? '' : 'locked'}" data-act="goblin" ${gobOpen(p) ? '' : 'aria-disabled="true"'}>
+      <span class="gm-i">${art(gobOpen(p) ? 'g-castle' : 'lock', '')}</span>
+      <span class="gm-t"><b>${t('gobTitle')}</b><small>${gobOpen(p) ? `${art('diamond', '', 'sm')} ${gobData(p).points} · ${t('gobBest', { n: gobData(p).best })}` : t('bonusLocked', { n: LEVELS.findIndex(lv => lv.id === GOB_GATE) + 1 })}</small></span>
     </button></div>`;
 }

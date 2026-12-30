@@ -750,6 +750,9 @@ document.addEventListener('click', e => {
   else if (act === 'pirate-sail') pirateSail();
   else if (act === 'tower') { if (towerOpen(Store.profile())) startTower(); }
   else if (act === 'tower-go') towerClimb();
+  else if (act === 'goblin') { if (gobOpen(Store.profile())) startGoblins(); }
+  else if (act === 'goblin-go') gobGo();
+  else if (act === 'goblin-buy') gobBuy(v);
   else if (act === 'pirate-buy') pirateBuy(v);
   else if (act === 'pirate-voy') pirateVoyage(v);
   else if (act === 'pirate-paint') piratePaint(+v);
