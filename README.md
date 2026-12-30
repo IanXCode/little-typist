@@ -2,6 +2,8 @@
 
 A touch-typing game for young children, in English and Indonesian.
 
+**Play it here: https://ianxcode.github.io/little-typist/**
+
 - Starts with finding the bumps on F and J, then adds a few keys per level, with a test to unlock each one.
 - Every key and word has a picture and is spoken in both languages.
 - Covers the whole keyboard: letters, Shift, punctuation, numbers, Enter, Backspace, and bonus symbol levels.
@@ -10,7 +12,7 @@ A touch-typing game for young children, in English and Indonesian.
 
 ## Play
 
-Open `index.html` in a browser, or serve the folder:
+Use the link above, or run it on your own computer: open `index.html` in a browser, or serve the folder:
 
     python3 -m http.server 8791
 
