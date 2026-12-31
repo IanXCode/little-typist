@@ -69,7 +69,7 @@ function gobPath() {
 }
 function gobWave(n) {
   const list = [];
-  const count = Math.min(22, 4 + Math.floor(n * 1.5));
+  const count = Math.min(26, 6 + Math.floor(n * 1.5));
   for (let i = 0; i < count; i++) {
     const r = Math.random();
     list.push(n >= 3 && r < Math.min(0.3, 0.06 * n) ? 'armor' : n >= 2 && r < Math.min(0.6, 0.15 * n) ? 'club' : 'goblin');
@@ -83,9 +83,9 @@ function gobStartWave() {
   const g = game;
   g.queue = gobWave(g.wave);
   g.stage = 'fight';
-  g.spawnIn = 900;
-  g.gap = g.perKey * Math.max(1.0, 2.6 * Math.pow(0.95, g.wave - 1));
-  g.cross = Math.min(34000, Math.max(9000, g.perKey * 10)) / Math.min(2, 1 + 0.05 * (g.wave - 1)) * (1 + 0.1 * gobData(Store.profile()).up.mud);
+  g.spawnIn = 500;
+  g.gap = g.perKey * Math.max(0.7, 1.7 * Math.pow(0.94, g.wave - 1));
+  g.cross = Math.min(24000, Math.max(7000, g.perKey * 7)) / Math.min(2.2, 1 + 0.06 * (g.wave - 1)) * (1 + 0.1 * gobData(Store.profile()).up.mud);
   Snd.horn();
   Music.boost = Math.min(1.35, 1 + 0.025 * (g.wave - 1)); // a touch faster every wave
   gobBanner(t('gobWave', { n: g.wave }));
